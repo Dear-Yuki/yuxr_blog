@@ -1,0 +1,1 @@
+import{_ as e,o,c as t}from"./chunks/framework.D-Oq9TVb.js";const p=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"column/Tool/index.md","filePath":"column/Tool/index.md"}'),n={name:"column/Tool/index.md"};function a(c,r,s,d,i,l){return o(),t("div")}const _=e(n,[["render",a]]);export{p as __pageData,_ as default};
